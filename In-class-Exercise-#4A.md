@@ -18,7 +18,7 @@ c.	Absolute Mean Square Loss Difference.
 1. Setting Project Interpreter.
 We need to change the Project Interpreter to python.exe of Anaconda3. Beside, we need add ternsorflow and numpy.
 ![](https://github.com/maxumkc/ICP6/blob/master/Interpreter.png?raw=true)
-2.We change the data and adding radom 100 data
+2.We change the data and adding radom data
 ![](https://github.com/maxumkc/ICP6/blob/master/Code.png?raw=true)
 
 3.We get the result.
